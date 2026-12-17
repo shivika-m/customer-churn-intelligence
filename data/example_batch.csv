@@ -1,0 +1,7 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,PhoneService,MultipleLines,PaperlessBilling,PaymentMethod,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies
+DEMO-001,46.0,19.75,856.5,Two year,No,Yes,No,No,Credit card (automatic),No internet service,No internet service,No internet service,No internet service,No internet service,No internet service
+DEMO-002,15.0,19.5,239.75,One year,No,Yes,No,Yes,Mailed check,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service
+DEMO-003,63.0,81.55,5029.05,Month-to-month,Fiber optic,Yes,Yes,Yes,Bank transfer (automatic),No,Yes,No,No,No,No
+DEMO-004,57.0,84.5,4845.4,Two year,DSL,Yes,Yes,Yes,Electronic check,Yes,No,Yes,Yes,Yes,Yes
+DEMO-005,72.0,24.75,1859.1,Two year,No,Yes,Yes,No,Credit card (automatic),No internet service,No internet service,No internet service,No internet service,No internet service,No internet service
+DEMO-006,1.0,45.3,45.3,Month-to-month,DSL,Yes,No,No,Electronic check,No,No,No,No,No,No

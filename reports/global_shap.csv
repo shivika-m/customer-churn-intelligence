@@ -1,0 +1,16 @@
+feature,mean_absolute_shap
+Contract,0.6282249
+tenure,0.46797508
+InternetService,0.3246179
+OnlineSecurity,0.21657333
+PaymentMethod,0.15543252
+TechSupport,0.15207334
+MonthlyCharges,0.13995282
+PaperlessBilling,0.101677835
+MultipleLines,0.07031628
+OnlineBackup,0.03996887
+StreamingMovies,0.038508974
+StreamingTV,0.03487383
+TotalCharges,0.031115165
+PhoneService,0.0
+DeviceProtection,0.0
