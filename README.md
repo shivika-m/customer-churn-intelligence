@@ -4,6 +4,8 @@ Use an IBM telecom customer record to answer three questions. How likely is this
 
 The dataset, trained model and results are included. You can open the app before learning how to train a model. An API key is optional.
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://customer-churn-intelligence-sm.streamlit.app/)
+
 ## Run the app on Windows
 
 1. Extract this ZIP into a new folder. This edition uses your existing 64-bit Python **3.11** installation.
