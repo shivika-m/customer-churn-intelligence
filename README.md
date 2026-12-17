@@ -8,6 +8,24 @@ The dataset, trained model and results are included. You can open the app before
 
 **Live Demo:** https://customer-churn-intelligence-sm.streamlit.app/
 
+## Tech Stack
+
+| Category | Technology |
+| --- | --- |
+| Programming Language | Python 3.11 |
+| Frontend / UI | Streamlit |
+| Data Processing | Pandas, NumPy |
+| Machine Learning | Scikit-learn, XGBoost |
+| Model Explainability | SHAP |
+| Model Storage | Joblib |
+| Data Visualization | Streamlit Charts |
+| API Integration | OpenAI API (Optional) |
+| HTTP Requests | Requests |
+| Dataset | IBM Telco Customer Churn |
+| Development Environment | VS Code |
+| Version Control | Git & GitHub |
+| Deployment | Streamlit Community Cloud |
+
 ## Run the app on Windows
 
 1. Extract this ZIP into a new folder. This edition uses your existing 64-bit Python **3.11** installation.
